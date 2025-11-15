@@ -28,7 +28,7 @@ This project focuses on analyzing crime statistics across India for the year 202
 
 Click to open the notebook:
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ApekshaNaik09/Crime-Data-Analysis-India-2020/blob/main/Crime.ipynb)
+(https://colab.research.google.com/github/ApekshaNaik09/Crime-Data-Analysis-India-2020/blob/main/Crime.ipynb)
 
 ---
 
